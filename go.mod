@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/hedzr/cmdr-loaders/lite v1.4.9
 	github.com/hedzr/cmdr/v2 v2.2.11
-	github.com/hedzr/is v0.9.11
+	github.com/hedzr/is v0.9.12
 	github.com/hedzr/logg v0.9.11
 )
 
@@ -20,8 +20,8 @@ require (
 	github.com/hedzr/store/providers/file v1.4.9 // indirect
 	github.com/pelletier/go-toml/v2 v2.4.3 // indirect
 	golang.org/x/exp v0.0.0-20261127181632-b10a66b71b35 // indirect
-	golang.org/x/net v0.63.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
-	golang.org/x/term v0.48.0 // indirect
+	golang.org/x/net v0.65.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
+	golang.org/x/term v0.49.0 // indirect
 	gopkg.in/hedzr/errors.v3 v3.3.5 // indirect
 )
